@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "title": "「家长智Net」最新推介：亲子密码 - 家校合作是孩子成长的基石",
+      "link": "https://www.parent.edu.hk/zh-cn/smart-parent-net/topics/article/code-home-school-cooperation",
+      "description": "家长智Net",
+      "pubDate": "2026/12/04 00:00:00",
+      "source": "教育局最新消息"
+    },
+    {
+      "title": "2025/2027年度中学学位分配 申请中一自行分配学位须知; 儿童道路安全攻略",
+      "link": "https://www.edb.gov.hk/sc/student-parents/parents-related/ebulletin-for-parents/2026-2027/20261203.html",
+      "description": "家长电子专递",
+      "pubDate": "2026/12/03 00:00:00",
+      "source": "教育局最新消息"
+    },
+    {
+      "title": "教育局公布申请中一自行分配学位安排",
+      "link": "/www.info.gov.hk/gia/general/202612/03/P2026120300177.htm",
+      "description": "新闻公报",
+      "pubDate": "2026/12/03 00:00:00",
+      "source": "教育局新聞公報"
+    },
+    {
       "title": "立法会十八题：优化电子学习模式",
       "link": "/www.info.gov.hk/gia/general/202612/02/P2026120200157.htm",
       "description": "立法会十八题：优化电子学习模式",
@@ -190,13 +211,6 @@
       "source": "教育局新聞公報"
     },
     {
-      "title": "「家长智Net」最新推介：亲子密码 - 父母与子女：一起走，走更远",
-      "link": "https://www.parent.edu.hk/zh-cn/smart-parent-net/topics/article/code-standbeside",
-      "description": "家长智Net",
-      "pubDate": "2026/11/06 00:00:00",
-      "source": "教育局最新消息"
-    },
-    {
       "title": "「中一选校」家长讲座现正接受报名",
       "link": "https://www.edb.gov.hk/sc/student-parents/parents-related/ebulletin-for-parents/2026-2027/20261106.html",
       "description": "家长电子专递",
@@ -281,5 +295,5 @@
       "source": "教育局常任秘書長演辭"
     }
   ],
-  "updated": "2026-12-03T06:53:29.056Z"
+  "updated": "2026-12-04T07:43:10.773Z"
 }
