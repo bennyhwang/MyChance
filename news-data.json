@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "title": "内地高等教育展今日开幕介绍升学资讯（附图）",
+      "link": "/www.info.gov.hk/gia/general/202612/05/P2026120500239.htm?fontSize=1",
+      "description": "新闻公报",
+      "pubDate": "2026/12/05 00:00:00",
+      "source": "教育局新聞公報"
+    },
+    {
       "title": "「家长智Net」最新推介：亲子密码 - 家校合作是孩子成长的基石",
       "link": "https://www.parent.edu.hk/zh-cn/smart-parent-net/topics/article/code-home-school-cooperation",
       "description": "家长智Net",
@@ -295,5 +302,5 @@
       "source": "教育局常任秘書長演辭"
     }
   ],
-  "updated": "2026-12-04T20:39:12.636Z"
+  "updated": "2026-12-05T07:18:30.529Z"
 }
